@@ -1,7 +1,7 @@
 {
   "version": "6.27.0",
   "filename": "traffic_simulator_hybrid-v6.27.0.py",
-  "sha256": "9b08e500208919d63e16c7a5a6404491bc0a234f43705a59024bc924da1d732f",
+  "sha256": "ef115fd4e0d5d23c762ea9df548be7f376e9115b51f041826f547aac5eb27b8b",
   "released_at": "2026-12-15",
   "changelog": [
     "Telegram settings now has one simple Update option.",
