@@ -14,6 +14,7 @@ Features:
   - Single-Message Live Telegram Progress Dashboard (editMessageText)
 """
 import base64
+import ast
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import csv
 import datetime
