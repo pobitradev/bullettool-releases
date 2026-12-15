@@ -1,0 +1,13 @@
+{
+  "version": "6.27.0",
+  "filename": "traffic_simulator_hybrid-v6.27.0.py",
+  "sha256": "9b08e500208919d63e16c7a5a6404491bc0a234f43705a59024bc924da1d732f",
+  "released_at": "2026-12-15",
+  "changelog": [
+    "Telegram settings now has one simple Update option.",
+    "Check Update shows the current version, new version, and detailed change list.",
+    "New-version notifications are sent once through Telegram.",
+    "Update download now shows a live progress bar.",
+    "Downloaded files are validated and SHA-256 verified; the previous script is backed up and user data/config files are preserved."
+  ]
+}
